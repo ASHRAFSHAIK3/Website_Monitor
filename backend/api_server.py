@@ -165,3 +165,14 @@ if __name__ == '__main__':
     print("WEB API READY. Running on http://127.0.0.1:5000")
     print("----------------------------------------------------------------------")
     app.run(debug=True, port=5000)
+from flask import Flask
+from flask_cors import CORS
+
+# Initialize your Flask app
+app = Flask(__name__) 
+
+# CRUCIAL: Replace the placeholder with your actual Vercel URL
+# You can also use "*" for development/testing, but specify the URL for production.
+CORS(app, origins=["https://web-checker.vercel.app"]) 
+
+# ... rest of your Flask routes ...

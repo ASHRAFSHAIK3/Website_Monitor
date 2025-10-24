@@ -1,4 +1,0 @@
-flask
-requests
-python-whois
-gunicorn  # Recommended for production deployment
